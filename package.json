@@ -1,0 +1,40 @@
+{
+  "name": "blog",
+  "version": "0.0.1",
+  "description": "Blog",
+  "author": "Ryota Mizumaki",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "lint:tsc": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier --write './src/**/*.{js,ts,jsx,tsx,json}'",
+    "format:dry-run": "prettier --check './src/**/*.{js,ts,jsx,tsx,json}'",
+    "precommit": "npm run lint:tsc && lint-staged",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "src/**/*.{js,ts,jsx,tsx}": [
+      "npm run format --"
+    ]
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.132.17",
+    "@tanstack/react-start": "^1.132.18",
+    "@vitejs/plugin-react": "^5.0.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "vite": "^7.1.7",
+    "vite-tsconfig-paths": "^5.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.1.14",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
