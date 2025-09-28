@@ -1,0 +1,47 @@
+.container {
+  margin: 1em;
+  padding: 1em;
+  background: lightblue;
+  border-radius: 5px;
+  overflow: clip;
+  box-sizing: border-box;
+
+  &.orange {
+    background: orange;
+  }
+
+  &.mini {
+    width: 100px;
+    text-align: center;
+  }
+
+  &.fullVH {
+    height: calc(100vh - 2em);
+  }
+
+  &.fullScreen {
+    animation: expandToFullscreen 0.2s ease forwards;
+  }
+
+  img {
+    width: 100%;
+  }
+}
+
+@keyframes expandToFullscreen {
+  0% {
+    transform: scale(1);
+  }
+
+  30% {
+    transform: scale(1.01);
+  }
+
+  100% {
+    transform: scale(1);
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    border-radius: 0;
+  }
+}
