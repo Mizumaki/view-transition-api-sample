@@ -1,0 +1,1 @@
+import{j as e,L as t,c as r}from"./main-D_qMcS1q.js";r("src_routes_index_tsx--updateCount_createServerFn_handler");function s(){return e.jsx(e.Fragment,{children:e.jsx(t,{to:"/posts",children:"Post一覧へ"})})}export{s as component};
