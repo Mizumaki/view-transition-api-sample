@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from 'react'
 // TODO: Use Global State instead
 let SELECTED: string | undefined = undefined
 
-export const ListPageTemplate = () => {
+export const ListPageTemplate = ({ slugs: _ }: { slugs: readonly string[] }) => {
   const [selected, setSelected] = useState(SELECTED)
   const xxxSelected = useCallback(() => setSelected('XXX'), [])
   const yyySelected = useCallback(() => setSelected('YYY'), [])

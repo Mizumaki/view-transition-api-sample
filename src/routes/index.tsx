@@ -1,5 +1,5 @@
 import * as fs from 'node:fs'
-import { createFileRoute, useRouter } from '@tanstack/react-router'
+import { createFileRoute, Link, useRouter } from '@tanstack/react-router'
 import { createServerFn } from '@tanstack/react-start'
 
 const filePath = 'count.txt'
@@ -27,12 +27,12 @@ export const Route = createFileRoute('/')({
 })
 
 function Home() {
-  const router = useRouter()
-  const state = Route.useLoaderData()
+  // const router = useRouter()
+  // const state = Route.useLoaderData()
 
   return (
     <>
-      Count: {state}
+      {/* Count: {state}
       <button
         type='button'
         onClick={() => {
@@ -42,7 +42,8 @@ function Home() {
         }}
       >
         Add 1
-      </button>
+      </button> */}
+      <Link to='/posts'>Post一覧へ</Link>
     </>
   )
 }
